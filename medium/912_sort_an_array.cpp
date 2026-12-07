@@ -18,8 +18,7 @@ public:
             if (A[i] <= A[j]){
                 temp.push_back(A[i]);
                 i++;
-            }
-            if (A[j] <= A[i]){
+            } else{
                 temp.push_back(A[j]);
                 j++;
             }
